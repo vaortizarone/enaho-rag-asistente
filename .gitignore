@@ -48,5 +48,7 @@ streamlit.log
 
 # Node/Slidev
 node_modules/
-slides/dist/
+package-lock.json
+!slides/package-lock.json
 slides/.slidev/
+slides/dist/
